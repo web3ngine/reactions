@@ -10,7 +10,7 @@ The script was developed by the Web-Engine.InFo team in collaboration with sever
 <img width="834" height="301" alt="image" src="https://github.com/user-attachments/assets/327f4388-6d5c-4132-891f-6344b71ec2e4" />
 
 
-Inside the archive folder you will find the contents of README.md — I have described everything in it.
+Inside the archive folder you will find the contents of README.md - I have described everything in it.
 
 If you have any difficulties, please write here, or contact me privately!!!
 
